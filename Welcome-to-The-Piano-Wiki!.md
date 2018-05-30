@@ -1,0 +1,1 @@
+We are pleased to inform you about our game - how it is done and what difficulties there were during its development!
