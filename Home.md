@@ -1,1 +1,3 @@
 Welcome to the ThePiano wiki!
+
+Here you can read all about our game! You can get to know the [Characters](https://github.com/stefan50/ThePiano/wiki/Characters), see the different in-game [Locations](https://github.com/stefan50/ThePiano/wiki/Characters) we are working on, the [Weapons](https://github.com/stefan50/ThePiano/wiki/Characters) that are available in the game or get to know what is [Behind the game](https://github.com/stefan50/ThePiano/wiki/Characters). 
